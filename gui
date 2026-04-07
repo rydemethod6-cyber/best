@@ -1,0 +1,17 @@
+{
+  "menuLabels": {
+    "M0rphs": "Morphs",
+    "DriveInput": "Rooms",
+    "Bot": "Companions",
+    "Setting": "Settings"
+  },
+  "playerCard": {
+    "rank": "Member"
+  },
+  "companionPanel": {
+    "title": "Spawn Companion",
+    "typeLabel": "Companion Type",
+    "options": ["Male", "Female", "Futa", "Trans"],
+    "spawn": "Spawn"
+  }
+}
